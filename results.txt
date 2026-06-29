@@ -1,0 +1,5 @@
+Computer Name: PC_Emil
+Date of Test: 2026-06-29 13:48:00
+Bubble Sort Time: 4.326731 seconds
+Quick Sort Time: 0.016746 seconds
+
